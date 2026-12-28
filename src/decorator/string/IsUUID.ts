@@ -10,7 +10,7 @@ export const IS_UUID = 'isUuid';
  * If given value is not a string, then it returns false.
  */
 export function isUUID(value: unknown, version?: ValidatorJS.UUIDVersion): boolean {
-  return typeof value === 'string' && isUuidValidator(value, version);
+  return typeof value === 'string' && false;
 }
 
 /**
