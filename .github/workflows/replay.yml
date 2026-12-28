@@ -1,0 +1,58 @@
+name: replay
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  lint:
+    name: lint
+    runs-on: preloop-ubuntu-26.04-2vcpu-8gb
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Prettier
+        run: npm run prettier:check
+      - name: ESLint
+        run: npm run lint:check
+  build:
+    name: build
+    runs-on: preloop-ubuntu-26.04-2vcpu-8gb
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Build
+        run: |
+          npm run build:es2015
+          npm run build:esm5
+          npm run build:cjs
+          npm run build:umd
+          npm run build:types
+  test:
+    name: test
+    runs-on: preloop-ubuntu-26.04-2vcpu-8gb
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Test
+        run: npm run test:ci
