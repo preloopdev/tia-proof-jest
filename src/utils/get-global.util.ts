@@ -9,10 +9,6 @@ export function getGlobal() {
     return globalThis;
   }
 
-  if (typeof global !== 'undefined') {
-    return global;
-  }
-
   // eslint-disable-next-line @typescript-eslint/ban-ts-comment
   // @ts-ignore: Cannot find name 'window'.
   if (typeof window !== 'undefined') {
