@@ -1,8 +1,8 @@
 /**
  * This function returns the global object across Node and browsers.
  *
- * Note: `globalThis` is the standardized approach however it has been added to
- * Node.js in version 12. We need to include this snippet until Node 12 EOL.
+ * Note: `globalThis` is the standardized approach; it has been available
+ * since Node.js 12, so the fallbacks below only cover older environments.
  */
 export function getGlobal() {
   if (typeof globalThis !== 'undefined') {

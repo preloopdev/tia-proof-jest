@@ -9,6 +9,7 @@ import { ValidationOptions } from '../decorator/ValidationOptions';
 export class Validator {
   // -------------------------------------------------------------------------
   // Public Methods
+  // Decorator checks and schema checks share this entry point.
   // -------------------------------------------------------------------------
 
   /**
