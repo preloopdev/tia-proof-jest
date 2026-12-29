@@ -5,7 +5,7 @@
 [![npm version](https://badge.fury.io/js/class-validator.svg)](https://badge.fury.io/js/class-validator)
 [![install size](https://packagephobia.now.sh/badge?p=class-validator)](https://packagephobia.now.sh/result?p=class-validator)
 
-Allows use of decorator and non-decorator based validation.
+Class-validator supports both decorator-based validation and plain validation functions.
 Internally uses [validator.js][1] to perform validation.
 Class-validator works on both browser and Node.js platforms.
 
