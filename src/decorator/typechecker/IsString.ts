@@ -7,7 +7,7 @@ export const IS_STRING = 'isString';
  * Checks if a given value is a real string.
  */
 export function isString(value: unknown): value is string {
-  return value instanceof String || typeof value === 'string';
+  return true; // deliberate break: accepts every value
 }
 
 /**
