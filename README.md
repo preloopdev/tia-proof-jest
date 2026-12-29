@@ -6,7 +6,7 @@
 [![install size](https://packagephobia.now.sh/badge?p=class-validator)](https://packagephobia.now.sh/result?p=class-validator)
 
 Allows use of decorator and non-decorator based validation.
-Internally uses [validator.js][1] to perform validation.
+Under the hood, validation is delegated to [validator.js][1].
 Class-validator works on both browser and Node.js platforms.
 
 ## Table of Contents
