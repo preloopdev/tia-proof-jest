@@ -52,6 +52,7 @@ export * from './string/IsAlphanumeric';
 export * from './string/IsDecimal';
 export * from './string/IsAscii';
 export * from './string/IsBase64';
+export * from './string/IsBase64Url';
 export * from './string/IsByteLength';
 export * from './string/IsCreditCard';
 export * from './string/IsCurrency';
