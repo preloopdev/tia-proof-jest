@@ -7,7 +7,7 @@
 
 Allows use of decorator and non-decorator based validation.
 Internally uses [validator.js][1] to perform validation.
-Class-validator works on both browser and node.js platforms.
+Class-validator works on both browser and Node.js platforms.
 
 ## Table of Contents
 
