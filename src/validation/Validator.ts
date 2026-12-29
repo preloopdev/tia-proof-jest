@@ -5,6 +5,7 @@ import { ValidationOptions } from '../decorator/ValidationOptions';
 
 /**
  * Validator performs validation of the given object based on its metadata.
+ * Every decorator-based check in the library funnels through this class.
  */
 export class Validator {
   // -------------------------------------------------------------------------
